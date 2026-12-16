@@ -51,6 +51,11 @@ prior bars only as warm-up history. Full candidate log in `CANDIDATES.md`.
 | Max drawdown, dev last 72 | 2.4% | 5.4% | 0.9% |
 | Trades, dev last 72 | 20 | 14 (incl. flatten) | 10 |
 
+Equity curves for both windows are in `assets/equity.png` (embedded in
+the README): the floor keeps the bot visibly above buy-and-hold through
+the dev decline, and visibly participating — not watching — in the
+mirrored rally.
+
 ## Known weaknesses (stated plainly)
 
 - **The floor is a real cost in a crash.** Holding 35% into the dev decline

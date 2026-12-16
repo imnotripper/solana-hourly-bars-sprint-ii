@@ -39,6 +39,8 @@ targeted evolution of that design, not a re-skin:
   churn, and `max_slippage_bps=500` bounds gap-plus-impact. Deterministic:
   no clock, environment, or randomness.
 
+![Equity curves: dev window and mirrored melt-up proxy, this bot vs buy-and-hold](assets/equity.png)
+
 ## Backtest (kit dev window + mirrored melt-up proxy)
 
 Local simulator (`backtest.py`, 15 bps/side, next-open fills) on the kit's
@@ -55,6 +57,10 @@ on:
 | Mirrored full 136 bars | **+$1,016** (47 trades, 5.1% DD) | +$911 |
 | Mirrored last 72 | +$155 (26 trades, 3.3% DD) | **+$262** |
 | Mirrored rolling 72h ×9 | mean +$171, beats B&H 3/9, best +$839 | mean +$240, best +$687 |
+
+Official kit `grade-local` on the dev window: **−$547.54 net PnL, 20
+trades, 6.26% max drawdown, guardrails met, reproduced byte-for-byte** —
+versus buy-and-hold's −$869.34, a **+$322 margin** on dev.
 
 The trade is explicit: versus the pure filter, this bot gives back roughly
 $150 of dev-window downside protection (it holds a 35% floor into a falling
